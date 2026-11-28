@@ -1,0 +1,66 @@
+(Hayashida and Koyano 2017 Gurobi)
+STATUS: FEASIBLE
+SOLUTION: TCGTTTACTGCATAAT
+DISTANCE: 11
+RUNTIME: 1800.9s
+BEST LOWER BOUND: 8
+GAP: 27.2727
+
+(MODIFIED Hayashida and Koyano 2017 Gurobi)
+STATUS: FEASIBLE
+SOLUTION: ATACTCAGTAGCATC
+DISTANCE: 11
+RUNTIME: 1800.86s
+BEST LOWER BOUND: 8
+GAP: 27.2727
+
+(Hayashida and Koyano 2017 CP-SAT)
+No solution was found.
+
+(MODIFIED Hayashida and Koyano 2017 CP-SAT)
+No solution was found.
+
+(Arbib et al. path Gurobi)
+STATUS: FEASIBLE
+SOLUTION: GTTGACTACATATCGT
+DISTANCE: 11
+RUNTIME: 1801.86s
+BEST LOWER BOUND: 7.5
+GAP: 31.8182
+
+(MODIFIED Arbib et al. path Gurobi)
+STATUS: FEASIBLE
+SOLUTION: TCGATACGCATACGTA
+DISTANCE: 10
+RUNTIME: 1800.26s
+BEST LOWER BOUND: 7.5
+GAP: 25
+
+(Arbib et al. matching Gurobi)
+No solution was found.
+
+(MODIFIED Arbib et al. matching Gurobi)
+No solution was found.
+
+(Arbib et al. path CP-SAT)
+STATUS: FEASIBLE
+SOLUTION: GAACATGTATGCG
+DISTANCE: 10
+RUNTIME: 1800.61s
+BEST LOWER BOUND: 7
+GAP: 30
+
+(MODIFIED Arbib et al. path CP-SAT)
+STATUS: FEASIBLE
+SOLUTION: ATATTCACGGTAG
+DISTANCE: 10
+RUNTIME: 1800.86s
+BEST LOWER BOUND: 7
+GAP: 30
+
+(Arbib et al. matching CP-SAT)
+No solution was found.
+
+(MODIFIED Arbib et al. matching CP-SAT)
+No solution was found.
+

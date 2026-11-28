@@ -1,0 +1,36 @@
+(Hayashida and Koyano 2017 Gurobi)
+FAILURE: Killed by SIGKILL (possible OOM)
+
+(MODIFIED Hayashida and Koyano 2017 Gurobi)
+FAILURE: Killed by SIGKILL (possible OOM)
+
+(Hayashida and Koyano 2017 CP-SAT)
+FAILURE: Killed by SIGKILL (possible OOM)
+
+(MODIFIED Hayashida and Koyano 2017 CP-SAT)
+FAILURE: Killed by SIGKILL (possible OOM)
+
+(Arbib et al. path Gurobi)
+FAILURE: Killed by SIGKILL (possible OOM)
+
+(MODIFIED Arbib et al. path Gurobi)
+FAILURE: Killed by SIGKILL (possible OOM)
+
+(Arbib et al. matching Gurobi)
+FAILURE: Killed by SIGKILL (possible OOM)
+
+(MODIFIED Arbib et al. matching Gurobi)
+FAILURE: Killed by SIGKILL (possible OOM)
+
+(Arbib et al. path CP-SAT)
+FAILURE: Killed by SIGKILL (possible OOM)
+
+(MODIFIED Arbib et al. path CP-SAT)
+FAILURE: Killed by SIGKILL (possible OOM)
+
+(Arbib et al. matching CP-SAT)
+FAILURE: Killed by SIGKILL (possible OOM)
+
+(MODIFIED Arbib et al. matching CP-SAT)
+FAILURE: Killed by SIGKILL (possible OOM)
+

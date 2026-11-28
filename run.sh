@@ -24,7 +24,7 @@ MODELS=(
 )
 
 # write using /instances as base dir and do not add extension
-FILE="/random/binary/BINARY_20_40_0"
+FILE="/random/protein/PROTEIN_10_10_1"
 
 cmake --build build
 
